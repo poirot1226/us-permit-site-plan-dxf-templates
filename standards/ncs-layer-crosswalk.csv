@@ -1,0 +1,11 @@
+Layer Name,NCS Discipline,AutoCAD Color Index (ACI),Default Linetype,DXF R2010 (AC1024) Entities,Legacy DXF R12 (AC1009) Fallback,Site Plan Description
+0,Base,7,CONTINUOUS,BLOCK primitives,Base layer,Standard AutoCAD base layer (white/black)
+C-PROP-LINE,Civil,1,PHANTOM,Closed LWPOLYLINE,Closed 2D POLYLINE,Parcel property boundary ring and interior excluded parcel holes (1:1 International Feet)
+C-PROP-SETB,Civil,32,DASHED,"LINE, Closed LWPOLYLINE","LINE, Closed 2D POLYLINE","Perpendicular setback reference lines, structure clearances, and recorded easement polygons"
+C-ROAD-PROP,Civil,8,DASHED,"LINE, TEXT","LINE, TEXT",Front and corner street right-of-way (R.O.W.) reference lines and street name labels
+C-BLDG-OTLN-E,Civil,8,CONTINUOUS,"Closed LWPOLYLINE, CIRCLE, ANSI31 HATCH","Closed 2D POLYLINE, CIRCLE (no HATCH)","Existing building footprints (primary residence, garage) and existing driveways/hardscape"
+C-BLDG-OTLN-N,Civil,94,CONTINUOUS,"Closed LWPOLYLINE, CIRCLE, ANSI31 HATCH","Closed 2D POLYLINE, CIRCLE (no HATCH)","New/proposed structures (shed, deck, pool, ADU, addition) with diagonal architectural hatch"
+C-SITE-FENC-N,Civil,140,DASHED,"Open LWPOLYLINE, LINE, CIRCLE","Open 2D POLYLINE, LINE, CIRCLE","Proposed open fence polylines, swing gate leaves, retaining walls, utilities, and site features"
+C-ANNO-DIMS,Civil,7,CONTINUOUS,"Aligned DIMENSION (SITEPLAN_FT), TEXT",TEXT callouts (no associative DIMENSION),Associative aligned setback dimensions and clearance measurement callouts
+C-ANNO-TEXT,Civil,7,CONTINUOUS,TEXT,TEXT,"Parcel bearings, edge lengths, L1..LN line/curve tables, structure labels, and permit sheet notes"
+G-ANNO-TTLB,General,5,CONTINUOUS,"LINE, TEXT","LINE, TEXT","General sheet title block metadata, true North arrow, lot coverage summary, and PLS disclaimer"
